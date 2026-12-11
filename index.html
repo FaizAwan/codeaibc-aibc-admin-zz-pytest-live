@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration (Live Preview)</title>
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-nav="list">Student Registration</a>
+    <nav>
+      <a href="#" data-nav="list">Students</a>
+      <a class="btn btn-small" href="#" data-nav="add">+ Add Student</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div id="flash"></div>
+
+    <!-- List view -->
+    <section id="view-list">
+      <div class="page-head">
+        <h1>Registered Students</h1>
+        <span class="count" id="count"></span>
+      </div>
+      <div class="table-wrap" id="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Full name</th>
+              <th>Email</th>
+              <th>Course</th>
+              <th>Registered</th>
+              <th class="actions">Action</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <div class="empty" id="empty" hidden>
+        <p>No students registered yet.</p>
+        <a class="btn" href="#" data-nav="add">Register the first student</a>
+      </div>
+    </section>
+
+    <!-- Add view -->
+    <section id="view-add" hidden>
+      <div class="page-head">
+        <h1>Register a Student</h1>
+      </div>
+      <form id="add-form" class="card form" novalidate>
+        <label>
+          Full name
+          <input type="text" name="full_name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Course
+          <input type="text" name="course" required>
+        </label>
+        <div class="form-actions">
+          <a class="btn btn-ghost" href="#" data-nav="list">Cancel</a>
+          <button type="submit" class="btn">Save Student</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="static/js/app.js"></script>
+</body>
+</html>
